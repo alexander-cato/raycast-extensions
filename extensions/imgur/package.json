@@ -42,7 +42,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.46.0",
-    "axios": "^1.2.3",
+    "axios": "^1.18.1",
     "form-data": "^4.0.0",
     "imgur": "^2.2.0",
     "mime-types": "^2.1.35"
@@ -51,9 +51,9 @@
     "@types/mime-types": "^2.1.1",
     "@types/node": "18.8.3",
     "@types/react": "18.0.9",
-    "@typescript-eslint/eslint-plugin": "^5.0.0",
-    "@typescript-eslint/parser": "^5.0.0",
-    "eslint": "^7.32.0",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
+    "eslint": "^10.8.0",
     "eslint-config-prettier": "^8.3.0",
     "prettier": "^2.5.1",
     "typescript": "^4.4.3"
