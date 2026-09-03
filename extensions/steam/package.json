@@ -46,7 +46,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.83.1",
-    "@raycast/utils": "^1.17.0",
+    "@raycast/utils": "^2.3.1",
     "data-fns": "^1.1.0",
     "date-fns": "^2.30.0",
     "node-fetch": "^3.3.2",
@@ -55,7 +55,7 @@
     "turndown": "^7.2.0"
   },
   "devDependencies": {
-    "@faker-js/faker": "^9.0.3",
+    "@faker-js/faker": "^10.5.0",
     "@raycast/eslint-config": "^1.0.11",
     "@types/node": "^22.7.4",
     "@types/react": "^18.3.10",
