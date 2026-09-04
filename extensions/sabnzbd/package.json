@@ -109,7 +109,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.79.0",
-    "@raycast/utils": "^1.16.5",
+    "@raycast/utils": "^2.3.1",
     "dayjs": "^1.11.13",
     "sabnzbd-api": "^1.5.0"
   },
