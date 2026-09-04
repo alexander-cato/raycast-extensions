@@ -39,7 +39,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.82.5",
-    "@raycast/utils": "^1.16.3",
+    "@raycast/utils": "^2.3.1",
     "axios": "^1.7.7",
     "crypto-js": "^4.0.0"
   },
