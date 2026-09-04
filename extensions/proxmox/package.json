@@ -49,7 +49,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.78.0",
-    "@raycast/utils": "^1.16.2"
+    "@raycast/utils": "^2.3.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^1.0.6",
