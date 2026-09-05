@@ -327,7 +327,7 @@
   "dependencies": {
     "@nem035/gpt-3-encoder": "^1.1.7",
     "@raycast/api": "^1.81.2",
-    "@raycast/utils": "^1.14.1",
+    "@raycast/utils": "^2.3.1",
     "@types/uuid": "^9.0.0",
     "cross-fetch": "^4.0.0",
     "csv-parse": "^5.5.3",
