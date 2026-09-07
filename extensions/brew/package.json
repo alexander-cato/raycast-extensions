@@ -145,11 +145,11 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.88.4",
-    "@raycast/utils": "^1.18.1",
+    "@raycast/utils": "^2.3.1",
     "@types/stream-json": "^1.7.8",
     "node-fetch": "^3.3.2",
     "stream-chain": "^2.2.5",
-    "stream-json": "^1.9.1"
+    "stream-json": "^3.6.0"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^1.0.11",

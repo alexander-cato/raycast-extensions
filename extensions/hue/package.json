@@ -106,7 +106,7 @@
     "bonjour-service": "^1.2.1",
     "chroma-js": "^2.4.2",
     "jimp": "^0.22.10",
-    "stream-json": "^1.8.0",
+    "stream-json": "^3.5.0",
     "xstate": "^4.38.3"
   },
   "devDependencies": {
